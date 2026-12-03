@@ -1,6 +1,6 @@
 # WiSense
 
-WiSense is a COMP 5112 research prototype that uses three ESP32 receivers to collect Wi-Fi Channel State Information (CSI). The dashboard shows live receiver signals, saves summaries for replay, and records raw CSI during labeled research trials.
+WiSense is a research prototype that uses three ESP32 receivers to collect Wi-Fi Channel State Information (CSI). The dashboard shows live receiver signals, saves summaries for replay, and records raw CSI during labeled research trials.
 
 ## Get started
 
