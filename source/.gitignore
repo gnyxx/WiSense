@@ -1,0 +1,10 @@
+**/build/
+.venv/
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
+**/dependencies.lock
+__pycache__/
+.DS_Store
+/data/
+/models/
