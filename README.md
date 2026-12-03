@@ -4,6 +4,8 @@ WiSense is a research prototype that uses three ESP32 receivers to collect Wi-Fi
 
 ## Get started
 
+After cloning the repository, open the `source/` directory before running the setup commands.
+
 - [Setup guide](source/START_HERE.md) for hardware, flashing, and running the dashboard.
 - [Source overview](source/README.md) for the firmware, collector, and analysis tools.
 - [Experiment results](source/docs/new_wifi_checkpoint.md) for the trials and held-out evaluation.
