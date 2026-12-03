@@ -1,0 +1,15 @@
+menu "WiSense receiver configuration"
+
+config WISENSE_WIFI_SSID
+    string "2.4 GHz Wi-Fi network name"
+    default ""
+    help
+        Enter the SSID for the 2.4 GHz home Wi-Fi network.
+
+config WISENSE_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+    help
+        Enter the password for the 2.4 GHz home Wi-Fi network.
+
+endmenu
